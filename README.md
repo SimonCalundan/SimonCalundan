@@ -5,6 +5,6 @@
 	</picture>
 </h1>
 
-Product Builder at [CARRUSLiNK](https://carruslink.com), working on the platform with AI agents and a focus on distributed systems.
+Product Builder at [CARRUSLiNK](https://carruslink.com). Former co-founder of Cernel.
 
 ![Simon_Status](https://img.shields.io/uptimerobot/ratio/m792420367-f091e387ec222bcb6558559a) [![SadServers Level](https://img.shields.io/badge/SadServers-Advanced-7B1FA2?style=plastic&labelColor=FFC400&logo=terraform&logoColor=1A237E&logoSize=auto)](https://sadservers.com/accounts/dashboard)
